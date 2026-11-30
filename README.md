@@ -8,6 +8,7 @@ My work focuses on speech synthesis, audiobook automation, local AI, model train
 
 ## Currently
 
+- Lead Full Stack Developer at [**HotelHero.ai**](https://hotelhero.ai/)
 - Working in information technology at **Adult Swim**
 - Experience with [**Gearbox**](https://gearboxgo.com/)
 - Studying at **Georgia State University**
